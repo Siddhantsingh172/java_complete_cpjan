@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Facebook/Facebook.iml" filepath="$PROJECT_DIR$/Facebook/Facebook.iml" />
+      <module fileurl="file://$PROJECT_DIR$/challenge/programing challenge/capgimini/ParentStudent/ParentStudent.iml" filepath="$PROJECT_DIR$/challenge/programing challenge/capgimini/ParentStudent/ParentStudent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/wrapperclass/collection/collection.iml" filepath="$PROJECT_DIR$/wrapperclass/collection/collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java new.iml" filepath="$PROJECT_DIR$/java new.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Facebook/libraries/libraries.iml" filepath="$PROJECT_DIR$/Facebook/libraries/libraries.iml" />
+      <module fileurl="file://$PROJECT_DIR$/newinterface/newinterface.iml" filepath="$PROJECT_DIR$/newinterface/newinterface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exception handling/s.iml" filepath="$PROJECT_DIR$/Exception handling/s.iml" />
+      <module fileurl="file://$PROJECT_DIR$/wrapperclass/wrapperclass.iml" filepath="$PROJECT_DIR$/wrapperclass/wrapperclass.iml" />
+    </modules>
+  </component>
+</project>
